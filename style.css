@@ -78,6 +78,7 @@ main {
   /* border: 3px solid green; */
   width: 50%;
   height: 80%;
+  border-radius: 100%;
 }
 
 .item-card img {
@@ -96,6 +97,14 @@ footer {
 
 .transition {
   transition: all 1s ease-in-out;
+}
+
+.img-transition {
+  transition: all 1s ease-in-out;
+}
+
+.img-transition:hover {
+  border-radius: 100%;
 }
 
 .transition:hover {
